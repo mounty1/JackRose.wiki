@@ -1,1 +1,0 @@
-JackRose is still very early in the design phase so this wiki will likely be reorganised greatly but the first matter I wanted to discuss is referencing multiple tables.
