@@ -6,12 +6,7 @@ Since JackRose views are XHTML, the corresponding notation is `<field name="fiel
 
 However, JackRose is more ambitious (or complicated, depending on the point of view) in that it will allow for data in a view to be taken from multiple tables.  To understand the motivation for this, consider the example of a Spanish to English vocabulary.  One might conflate the two words _arrasar_ (to devastate or raze) and _arrastrar_ (to drag) and thus would want a _cf._-style note or comment on the respective cards.  Of course, one can just add a comment field but this is unstructured and personalises the table because different users will want different comments, according to what words they conflate.  So the proper solution is a second table, called _conferanda_ or _associations_, which associates a word with those similar, and the view displays whatever rows are set up in that table.
 
-At this stage I don't know what form the reference will take.  The first step is to define a datasource (database table) in ones .cfg:
-
-    <datasource label="conferanda-spanish" form="Postgres" server="localhost" port="9010" database="learning" namespace="all" table="conferanda-spanish"/>
-    <!-- no views;  external references only --!>
-
-then in the view:
+At this stage I don't know what form the reference will take.  The first step is to define a datasource (database table) then in the view:
 
     <field source="conferanda-spanish" row-pre="<i>cf.</i>" row-post="<br/>" row-inter="="/>
 
