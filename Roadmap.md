@@ -15,7 +15,11 @@ This will become a list of issues/enhancements.
 <tr>
   <td>Duplication of primary key</td>
   <td>I think this is done, but review all relevant code to ensure that
-      we do something sensible in the face of duplicate primary keys.</td>
+      we do something sensible in the face of duplicate primary keys.
+      Similarly, we can store the primary key fields and check that they
+      haven't changed on startup, which would indicate a change in the data-source
+      specification.
+      Also check that the referenced source <i>does</i> have a non-null primary key.</td>
   <td>1.0</td>
 </tr>
 <tr>
@@ -31,10 +35,14 @@ This will become a list of issues/enhancements.
   <td>1.1</td>
 </tr>
 <tr>
-  <td>Partial card ordering</td>
-  <td>To impose learning of basic material before more derived or advanced
-      material is presented, as <a href="https://ankiweb.net/shared/info/699486759">Anki</a>
-      and <a href="http://sfondilias.com/publications/calculus1987.pdf">this</a>.</td>
+  <td>Security Model</td>
+  <td>Role-based, configurable, hierarchical write rights to data.</td>
+  <td>1.1</td>
+</tr>
+<tr>
+  <td>Undo and re-do</td>
+  <td>The obvious way is to use the back- and fore- buttons, and this means keeping a sequence
+      counter in the session.</td>
   <td>1.1</td>
 </tr>
 <tr>
