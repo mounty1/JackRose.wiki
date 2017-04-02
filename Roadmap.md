@@ -35,8 +35,10 @@ This will become a list of issues/enhancements.
   <td>1.1</td>
 </tr>
 <tr>
-  <td>Security Model</td>
-  <td>Role-based, configurable, hierarchical write rights to data.</td>
+  <td>Partial card ordering</td>
+  <td>To impose learning of basic material before more derived or advanced
+      material is presented, as <a href="https://ankiweb.net/shared/info/699486759">Anki</a>
+      and <a href="http://sfondilias.com/publications/calculus1987.pdf">this</a>.</td>
   <td>1.1</td>
 </tr>
 <tr>
